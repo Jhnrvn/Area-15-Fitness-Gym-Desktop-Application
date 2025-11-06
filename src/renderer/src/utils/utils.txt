@@ -1,0 +1,2 @@
+1. addingNewMember.utils.js 
+    - utility functions that is use across the members page.

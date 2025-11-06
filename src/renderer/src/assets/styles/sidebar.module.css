@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-a15fg-yellow: #fec32b;
+  --color-a15fg-yellow-dark: #ffae00;
+  --color-a15fg-orange: #e67d3b;
+  --color-a15fg-black: #262626;
+  --color-a15fg-black-2: #1c1c1c;
+  --color-a15fg-black-3: #010409;
+  --color-google-red: #d64937;
+  --color-facebook-blue: #0866ff;
+  --font-poppins: "Poppins", sans-serif;
+  --breakpoint-3xl: 120rem;
+}
+
+.active {
+  @apply border-l-a15fg-yellow text-a15fg-yellow border-x-4 border-y-2 border-s-transparent;
+}
